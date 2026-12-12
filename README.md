@@ -1,7 +1,8 @@
 # Lanterndeep — chart the maze, reach the gate
 
-[![Built with make.fun](https://img.shields.io/badge/built%20with-make.fun-ff9a3c)](https://make.fun)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--maze--game-2c5a34)](https://make.fun/c/best-maze-game-20261212-1200)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/brendley224der/best-maze-game-20261212-1200/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/brendley224der/best-maze-game-20261212-1200/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 An original lantern-lit maze game that plays offline in a desktop browser
 from static files — no network requests, no libraries, keyboard and mouse.
